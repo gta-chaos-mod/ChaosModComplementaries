@@ -182,6 +182,10 @@ public:
         HOOK (GlobalHooksInstance::Get (), Hooked_DrawBlur, void (float),
               0x704E8A);
 
+        // Disable Heat Haze
+        HOOK_ARGS (GlobalHooksInstance::Get (), Hooked_HeatHazeFX,
+                   void (float, bool), 0x701780);
+
         // TODO: Option to disable music during dance and lowrider minigame
         // We will probably have to set the SFX volume to 0.
         // Alternatively, changing the pointer to our own variable
@@ -414,6 +418,22 @@ private:
     Hooked_DrawBlur (auto &&cb)
     {
         if (CONFIG ("Fixes.DisableBlur", false)) return;
+
+        cb ();
+    }
+
+    static void
+    Hooked_HeatHazeFX (auto &&cb, float &intensity, bool &alphaMaskMode)
+    {
+        if (CONFIG ("Fixes.DisableHeatHaze", false))
+        {
+            // Haze from particle effects, nothing else depends on it
+            if (alphaMaskMode) return;
+
+            // Don't skip the call: UnderWaterRipple reuses the screen copy
+            // made in here. Zero intensity makes the haze invisible.
+            intensity = 0.0f;
+        }
 
         cb ();
     }

@@ -93,6 +93,10 @@ RemoveFrameDelay = true
 # Default: false
 DisableBlur = false
 
+# Disables the heat haze / screen distortion effect
+# Default: false
+DisableHeatHaze = false
+
 # Disables warning that the player has cheated when trying to save the game
 # Default: true
 DisableCheatWarning = true

@@ -5,7 +5,7 @@ A complementary mod for the GTA Trilogy Chaos Mod
 This mod has some functionality that was initially implemented into the GTA Trilogy Chaos Mod (mostly the SA side of it)
 because I didn't feel the need to create a new mod just for these things.
 
-However, since the Trilogy Chaos Mod is being pretty much rewritten from the ground up (v3.0) I thought it would be a good
+However, since the Trilogy Chaos Mod was pretty much rewritten from the ground up (v3.0) I thought it would be a good
 opportunity to strip some functionality out of it into a separate mod.
 
 # What does this mod offer?
@@ -28,6 +28,7 @@ It currently has options to:
 - **Remove** the **tutorial help markers / pickups** at the 2 hospitals and police station in Los Santos
 - **Keep your weapons** when you die or get busted without the need for the corresponding girlfriends (Denise and Barbara)
 - **Disable** the on-screen blur that happens when you drive fast
+- **Disable** the on-screen heat haze that happens during hot / sunny weather
 - **Allow** story races ("High Stakes, Low-Rider", "Wu Zi Mu" and "Farewell, My Love...") with **all** vehicle classes
 - **Make the airport in the Desert super cheap** (Only $5)
 - **Disable** the time checks in some missions so you can start them at whatever time you want (e.g. Life's A Beach, Home Invasion, ...)
